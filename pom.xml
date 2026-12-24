@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.47</version>
+        <version>3.0.48</version>
     </parent>
 
     <artifactId>postgres-leader-latch</artifactId>
@@ -31,7 +31,7 @@
 
         <!-- Versions for required dependencies -->
         <kiwi.version>5.5.0</kiwi.version>
-        <kiwi-bom.version>3.3.7</kiwi-bom.version>
+        <kiwi-bom.version>3.3.8</kiwi-bom.version>
 
         <!-- Versions for test dependencies -->
         <kiwi-test.version>4.4.0</kiwi-test.version>

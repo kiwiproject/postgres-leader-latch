@@ -7,9 +7,6 @@ on:
     # The branches below must be a subset of the branches above
     branches: [ "main" ]
     types: [ opened, synchronize, reopened ]
-    paths-ignore:
-      - '**/*.md'
-      - '**/*.txt'
   schedule:
     - cron: '21 9 * * 2'  # At 09:21 on Tuesdays
   workflow_dispatch:
